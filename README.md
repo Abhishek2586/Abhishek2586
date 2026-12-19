@@ -1,198 +1,156 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,25:0d1b2a,55:1b2838,85:162032,100:0d1117&height=220&section=header&text=Abhishek%20Bhangdiya&fontSize=54&fontColor=58a6ff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Healthcare%20Researcher%20%E2%80%A2%20Multi-Agent%20Systems&descSize=16&descAlignY=57&descAlign=50&descFontColor=7d8590"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0f172a,65:172554,100:0d1117&height=210&section=header&text=Abhishek%20Bhangdiya&fontSize=52&fontColor=e6edf3&animation=fadeIn&fontAlignY=38&desc=AI%20Systems%20%20%E2%80%A2%20%20Healthcare%20Research%20%20%E2%80%A2%20%20Full-Stack%20Engineering&descSize=16&descAlignY=58&descAlign=50&descFontColor=58a6ff"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2600&pause=900&color=58A6FF&background=00000000&center=true&vCenter=true&multiline=false&width=680&lines=🏥+Healthcare+AI+Researcher+—+Published+%40+ICTEAH+2026;🤖+Multi-Agent+LangGraph+%2B+Groq+Systems+Builder;🔬+ScriptCare%3A+CV+%2B+HTR+%2B+NER+%2B+LLM+Prescription+Pipeline;📍+3rd+Year+B.Tech+AIML+%40+VIT+Pune;⚡+IEEE+CIS+Mgmt+Sec+%7C+Open+to+Internships+%26+Collabs)](https://github.com/Abhishek2586)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=900&color=58A6FF&background=00000000&center=true&vCenter=true&multiline=false&width=740&lines=Intern+%40+Flyrank+%7C+Brand+Ambassador+%40+HackIndia+%7C+Ex-Infosys+Springboard;Published+Healthcare+AI+Researcher+%40+ICTEAH+2026+%7C+Patent+in+Examination;Building+Production+RAG%2C+Multi-Agent+Workflows+%26+Data-Centric+ML;3rd+Year+B.Tech+AIML+%40+VIT+Pune+%7C+IEEE+CIS+Management+Secretary)](https://github.com/Abhishek2586)
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Abhishek2586&color=58a6ff&style=flat-square&label=👁️+Profile+Hits)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishekbhangdiya)
 &nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abhishekbhangdiya)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=github&logoColor=58a6ff)](https://abhishekbhangdiya.github.io)
 &nbsp;
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhishekbhangdiya.github.io-58a6ff?style=flat-square&logo=github&logoColor=white)](https://abhishekbhangdiya.github.io)
+[![Live PWA](https://img.shields.io/badge/LocalXplorer%20Live-161b22?style=for-the-badge&logo=firebase&logoColor=3fb950)](https://localxplorer.web.app)
 &nbsp;
-[![Live App](https://img.shields.io/badge/LocalXplorer-Live%20PWA-00e676?style=flat-square&logo=firebase&logoColor=white)](https://localxplorer.web.app)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=ea4335)](mailto:abhishekbhangdiya@gmail.com)
+
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Abhishek2586&color=1f6feb&style=flat-square&label=Profile+Views)
 &nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:abhishekbhangdiya@gmail.com)
+![Status](https://img.shields.io/badge/Status-Open%20to%20SWE%20%2F%20ML%20Internships%20%26%20Research-3fb950?style=flat-square)
 
 </div>
 
----
+<br/>
 
-## 💻 Boot Sequence
+<!-- EXECUTIVE 3-COLUMN SNAPSHOT -->
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### 🧭 Currently
+* **Intern** @ **Flyrank**
+* **Brand Ambassador** @ **HackIndia**
+* **B.Tech AIML** (3rd Year) @ **VIT Pune**
+* **Mgmt Secretary** @ IEEE CIS
+* **Ops Coordinator** @ GedIT Club
+
+</td>
+<td width="33%" valign="top">
+
+### 🏆 Research & Track Record
+* **Published** @ ICTEAH 2026 *(PulmoScan AI)*
+* **Under Review** — Conference Paper *(ScriptCare)*
+* **Patent Examination** *(NEXORA Health)*
+* **Ex-Intern** @ Infosys Springboard 6.0
+* **5× Certified** — Google Cloud Vertex AI
+
+</td>
+<td width="33%" valign="top">
+
+### ⚡ Engineering Focus
+* **RAG & Multi-Agent AI** *(LangGraph, OpenAI, ChromaDB)*
+* **Clinical CV & NLP** *(YOLOv8, TrOCR, BioClinicalBERT)*
+* **Data-Centric ML** *(PyTorch, Cleanlab, Forecasting)*
+* **Full-Stack Systems** *(Next.js, React, FastAPI, Prisma)*
+
+</td>
+</tr>
+</table>
+
+<br/>
 
 ```bash
-abhishek@vit-pune:~$ whoami
-> Abhishek Bhangdiya — AI/ML Engineer-in-training, Healthcare AI focus
-
-abhishek@vit-pune:~$ cat status.log
-[PUBLISHED]  PulmoScan AI ............. ICTEAH 2026, KJ Somaiya College
-[IN REVIEW]  ScriptCare ................ CV + HTR + NER + LLM pipeline
-[SHIPPED]    LocalXplorer .............. live PWA, Lighthouse 90+
-[BUILT 48H]  CostSentinel .............. ET Gen AI Hackathon 2026 (solo)
-[FILED]      NEXORA Health ............. patent examination stage
-
-abhishek@vit-pune:~$ echo $CURRENTLY_LEARNING
-"Agentic systems at scale, RAG that actually retrieves, sleep > 5hrs"
-
-abhishek@vit-pune:~$ ./availability --check
-✅ open_to_internships=true
-✅ open_to_research_collabs=true
-✅ open_to_cool_ideas=true
-```
-
-<div align="center">
-
-![Ask](https://img.shields.io/badge/Ask%20me%20about-Computer%20Vision-58a6ff?style=flat-square)
-![Ask](https://img.shields.io/badge/Ask%20me%20about-Multi--Agent%20AI-58a6ff?style=flat-square)
-![Ask](https://img.shields.io/badge/Ask%20me%20about-RAG%20%26%20LLMs-58a6ff?style=flat-square)
-![Ask](https://img.shields.io/badge/Ask%20me%20about-Healthcare%20AI-58a6ff?style=flat-square)
-![Ask](https://img.shields.io/badge/Ask%20me%20about-Full--Stack%20React-58a6ff?style=flat-square)
-
-</div>
-
----
-
-## 🧬 System Profile
-
-<img align="right" width="195" src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Cat on keyboard"/>
-
-```yaml
-# /etc/abhishek/profile.yaml
-name:          "Abhishek Bhangdiya"
-version:       3.0                 # 3rd Year B.Tech AIML @ VIT Pune
-degree:        "B.Tech – AI & ML Engineering (2024–2028)"
-college:       "Vishwakarma Institute of Technology, Pune"
-
-specialisations:
-  - "Healthcare Computer Vision  →  YOLOv8, TrOCR, BioClinicalBERT"
-  - "Multi-Agent Agentic AI      →  LangGraph, LangChain, Groq"
-  - "Full-Stack AI Apps          →  React + FastAPI + Firebase"
-  - "NLP Pipelines               →  NER, Fuzzy Matching, RAG"
-
-milestones:
-  published:   "PulmoScan AI @ ICTEAH 2026 🎖️"
-  internship:  "AI & Data Analytics @ Infosys Springboard 6.0"
-  hackathon:   "CostSentinel – ET Gen AI Hackathon 2026 (solo build)"
-  patent:      "NEXORA Health (IoT + ML) – examination stage"
-  clubs:       ["IEEE CIS – Management Secretary",
-                "GedIT Coding Club – Operations Coordinator"]
-
-current_obsession: "ScriptCare – paper under review 📜"
-fuel:          "Chai ☕  |  Debug sessions  |  Deadlines"
-status:        "open_to: [internships, research_collabs, cool_ideas]"
-```
-
-<br clear="right"/>
-
----
-
-## 🗺️ The Build Log — 2024 → 2028
-
-```mermaid
-timeline
-    title From "Hello World" to a paper under review
-    2024 : Started B.Tech AIML @ VIT Pune : Joined IEEE CIS & GedIT Coding Club
-    2025 : Built LASERHANDTRACKER (real-time CV) & Fruit Ninja Pro : Shipped UrbanNest DBMS, Job Scheduling (C), Employee Mgmt (Java)
-    2026 H1 : Infosys Springboard Internship — built File-AI (RAG) : PulmoScan AI published @ ICTEAH 2026 : CostSentinel — ET Gen AI Hackathon, solo
-    2026 H2 : ScriptCare paper submitted & under review : NEXORA Health reaches patent examination : LocalXplorer shipped live, Lighthouse 90+
-    2027-28 : Open to research internships & collabs : Targeting grad-level ML research
+abhishek@vit-pune:~$ cat focus.log
+[SHIPPING]   Intern @ Flyrank · Building scalable AI & full-stack systems
+[RESEARCH]   ScriptCare (CV + HTR + NER + LLM prescription pipeline) — paper under review
+[RECENT]     HypothesisGuard · DataGuard ML · Streaming RAG Knowledge Base · FasalNiti · LocalConnect
+[MISSION]    "Build transparent AI systems that survive production — not just notebooks."
 ```
 
 ---
 
-## 🏅 Proof of Work
+## 🚀 Flagship Builds
 
-<div align="center">
-
-[![Published](https://img.shields.io/badge/📜%20Published-ICTEAH%202026%20%7C%20PulmoScan%20AI-1f6feb?style=for-the-badge)](https://github.com/Abhishek2586/Lung_Nodule_Detection)
-[![Research](https://img.shields.io/badge/🔬%20Under%20Review-ScriptCare%20Conference%20Paper-8b949e?style=for-the-badge)](#)
-[![Internship](https://img.shields.io/badge/💼%20Intern-Infosys%20Springboard%206.0-0366d6?style=for-the-badge)](#)
-[![Hackathon](https://img.shields.io/badge/🤖%20Hackathon-ET%20Gen%20AI%202026%20%7C%20CostSentinel-238636?style=for-the-badge)](#)
-[![Patent](https://img.shields.io/badge/💡%20Patent%20Stage-NEXORA%20Health-da3633?style=for-the-badge)](https://github.com/Abhishek2586/NEXORA-HEALTH)
-[![Google Cloud](https://img.shields.io/badge/☁️%20Certified-Google%20Cloud%20Vertex%20AI%20%7C%205%20Certs-4285f4?style=for-the-badge)](#)
-
-</div>
-
----
-
-## 🚀 Featured Projects
-
-> Roughly ordered by complexity / impact. Click the name to go to the repo.
+> Six high-impact projects spanning **Healthcare AI, Transparent Agents, Data-Centric ML, and Production RAG**.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🩺 ScriptCare — AI Prescription Analyser
-`Computer Vision` `HTR` `NER` `LLMs` `FastAPI` `React`
+![Status](https://img.shields.io/badge/Conference%20Paper-Under%20Review-a371f7?style=flat-square)
 
-5-stage end-to-end pipeline: **YOLOv8-Nano** detects prescription regions → **TrOCR** reads the handwriting → **BioClinicalBERT** tags medication entities → fuzzy matching validates drug names → FastAPI + React delivers structured output.
+**Pipeline:** `YOLOv8-Nano` → `TrOCR` → `BioClinicalBERT` → `Fuzzy + LLM Validation`
 
-Digitises scrawled doctor notes into validated, queryable medication data. **Conference paper under review.**
+End-to-end 5-stage clinical vision and NLP system that converts handwritten medical prescriptions into validated, structured, actionable medication records via a FastAPI + React interface.
+
+`Computer Vision` · `HTR` · `NER` · `LLMs` · `FastAPI` · `React`
 
 </td>
 <td width="50%" valign="top">
 
 ### 🫁 [PulmoScan AI](https://github.com/Abhishek2586/Lung_Nodule_Detection) — Lung Cancer Detection
-`Google Gemini` `React.js` `Computer Vision` `TypeScript` `Firebase`
+![Published](https://img.shields.io/badge/Published-ICTEAH%202026-1f6feb?style=flat-square)
 
-Analyses chest X-rays & CT scans for early-stage lung cancer. Generates real-time risk heatmaps, severity scoring, and a patient registry dashboard. **Published at ICTEAH 2026, KJ Somaiya College of Engineering. 🎖️**
+**Capability:** `Chest X-Ray / CT` → `Risk Heatmaps` → `Severity & Pathology Reports`
+
+Medical imaging diagnostic platform for early-stage lung cancer detection with real-time visual heatmaps, severity scoring, and a clinical patient registry dashboard. Published at **ICTEAH 2026 (KJ Somaiya)**.
+
+`Google Gemini` · `Computer Vision` · `React` · `TypeScript` · `Firebase`
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+### 🧭 HypothesisGuard — AI Research Copilot
+![Build](https://img.shields.io/badge/Transparent%20AI-Full--Stack%20Copilot-3fb950?style=flat-square)
+
+**Workflow:** `Idea` → `Claim` → `Balanced Evidence` → `Experiment` → `Build Plan`
+
+Turns rough project ideas into research-backed, test-ready engineering plans. Designed around strict transparency: visible sources, explicit hard blockers, explainable **Proceed / Revise / Improve Evidence** verdicts, saved research runs, and a Telegram progress companion.
+
+`Next.js` · `PostgreSQL` · `AI Workflows` · `Telegram Bot`
+
+</td>
+<td width="50%" valign="top">
+
+### 🛡️ DataGuard ML — Image Dataset Auditor
+![Build](https://img.shields.io/badge/Data--Centric%20ML-Auditing%20Platform-f0883e?style=flat-square)
+
+**Engine:** `PyTorch Embeddings` → `Cleanlab Audit` → `Versioned Repair & Export`
+
+End-to-end dataset quality platform detecting mislabeled samples, duplicate images, anomalies, and degraded pixels. Ships with predictive repair recommendations, rare-visual-pattern protection, evidence certificates, dataset versioning, and rollback.
+
+`PyTorch` · `Cleanlab` · `scikit-learn` · `Streamlit` · `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📚 AI-Powered Knowledge Base (RAG)
+![Build](https://img.shields.io/badge/Production%20RAG-Multi--Tenant-58a6ff?style=flat-square)
+
+**Stack:** `PDF/DOCX/TXT + OCR` → `OpenAI Embeddings` → `ChromaDB` → `Streaming Q&A`
+
+Full-stack document intelligence platform delivering streaming, source-grounded answers across uploaded files. Engineered with JWT authentication, isolated multi-user workspaces, OCR ingestion, and AWS S3 storage.
+
+`OpenAI` · `ChromaDB` · `AWS S3` · `OCR` · `JWT` · `React`
+
+</td>
 <td width="50%" valign="top">
 
 ### 🤖 CostSentinel — Enterprise Cost Intelligence
-`LangGraph` `Groq Llama 3.3-70B` `SQLite` `Streamlit`
+![Hackathon](https://img.shields.io/badge/ET%20Gen%20AI%202026-48h%20Solo%20Build-238636?style=flat-square)
 
-Multi-agent system with a **Sentinel → Diagnosis → Action → Executor** pipeline. Handles three enterprise scenarios: vendor duplicate detection, cloud cost spike diagnosis, and SLA breach prevention. **Built solo in 48h for ET Gen AI Hackathon 2026.**
+**Loop:** `Sentinel` → `Diagnosis` → `Action` → `Executor`
 
-</td>
-<td width="50%" valign="top">
+Autonomous multi-agent FinOps system orchestrating vendor duplicate detection, cloud cost spike root-cause analysis, and proactive SLA breach prevention. Architected and shipped solo in 48 hours.
 
-### 🗺️ [LocalXplorer](https://localxplorer.web.app) — Cultural Discovery PWA
-`React 18` `TypeScript` `Firebase` `Tailwind CSS` `PWA`
-
-Production app running live at [localxplorer.web.app](https://localxplorer.web.app). Smart location intelligence for urban exploration. **Lighthouse score 90+** via lazy loading, code splitting, and service-worker caching. Real users, real traffic.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📄 [File-AI](https://github.com/Abhishek2586/File-AI) — RAG Document Intelligence
-`RAG` `LLMs` `Embeddings` `FastAPI` `Python`
-
-Enterprise document intelligence platform — semantic search and conversational querying over uploaded files with full ingestion → embedding → retrieval pipelines. Built during **Infosys Springboard Internship 6.0** (Feb–Apr 2026).
-
-</td>
-<td width="50%" valign="top">
-
-### 🏙️ [UrbanSimAI](https://github.com/Abhishek2586/UrbanSimAI) — Complaint Routing System
-`NLP` `CNN` `TypeScript` `MIT License`
-
-City-scale complaint routing using NLP classification + CNN pattern recognition. Routes issues to the right department automatically. Simulates urban governance decision-making.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💡 [NEXORA Health](https://github.com/Abhishek2586/NEXORA-HEALTH) — IoT Patient Monitoring
-`ESP32` `FastAPI` `Random Forest` `TypeScript`
-
-Real-time patient vitals streaming via IoT sensors. ML-based anomaly detection triggers alerts before critical events. **Patent examination stage.**
-
-</td>
-<td width="50%" valign="top">
-
-### 🏦 [NexBank-OS](https://github.com/Abhishek2586/NexBank-OS) — FinTech Banking System
-`HTML` `JavaScript` `Secure Transactions` `MIT License`
-
-Full-featured banking simulation with secure transaction workflows, account management, and financial operations. Clean separation of concerns for real-world finance logic.
+`LangGraph` · `Groq Llama 3.3-70B` · `SQLite` · `Streamlit`
 
 </td>
 </tr>
@@ -200,130 +158,103 @@ Full-featured banking simulation with secure transaction workflows, account mana
 
 ---
 
-## ⚡ Tech Stack
+## 🌐 Shipped Platforms & Domain Systems
+
+| Project | Highlights & Impact | Stack | Status |
+| :--- | :--- | :--- | :---: |
+| 💡 **[NEXORA Health](https://github.com/Abhishek2586/NEXORA-HEALTH)** | Real-time ESP32 vitals streaming, Random Forest anomaly alerts, telemedicine & medical records | `ESP32` `FastAPI` `Random Forest` `React` `TS` | ![Patent](https://img.shields.io/badge/Patent%20Stage-da3633?style=flat-square) |
+| 🗺️ **[LocalXplorer](https://localxplorer.web.app)** | Live cultural & Metro discovery PWA for Pune — code-split, offline-ready, **90+ Lighthouse** | `React 18` `TypeScript` `Firebase` `Tailwind` | ![Live](https://img.shields.io/badge/Live%20PWA-3fb950?style=flat-square) |
+| 🌾 **FasalNiti** | Price-aware AgriTech decision framework combining dual-horizon forecasting, crop decay economics & **GADI** | `Forecasting` `Agronomic Modeling` `Python` | ![Framework](https://img.shields.io/badge/Decision%20Engine-58a6ff?style=flat-square) |
+| 🤝 **LocalConnect** | 3-portal service marketplace (10 categories) with approval workflows, estimates & overlap-safe scheduling | `Node.js` `Prisma ORM` `JWT` `RBAC` | ![Full-Stack](https://img.shields.io/badge/Marketplace-8957e5?style=flat-square) |
+
+---
+
+## ⚡ Engineering Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,js,ts,java,c,cpp,html,css,react,nodejs,fastapi,flask,firebase,mongodb,mysql,sqlite,docker,git,github,linux,opencv,pytorch,tensorflow,figma,vscode&theme=dark&perline=12"/>
-
-<br/><br/>
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logoColor=white)
-![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=google-cloud&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+| Layer | Technologies |
+| :--- | :--- |
+| **AI, ML & Agents** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=EE4C2C) ![TensorFlow](https://img.shields.io/badge/TensorFlow-161b22?style=flat-square&logo=tensorflow&logoColor=FF6F00) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=F7931E) ![OpenCV](https://img.shields.io/badge/OpenCV-161b22?style=flat-square&logo=opencv&logoColor=5C3EE8) ![LangChain](https://img.shields.io/badge/LangChain-161b22?style=flat-square&logo=langchain&logoColor=3fb950) ![LangGraph](https://img.shields.io/badge/LangGraph-161b22?style=flat-square&logo=langgraph&logoColor=58a6ff) ![OpenAI](https://img.shields.io/badge/OpenAI-161b22?style=flat-square&logo=openai&logoColor=white) ![HuggingFace](https://img.shields.io/badge/HuggingFace-161b22?style=flat-square&logo=huggingface&logoColor=FFD21E) ![Groq](https://img.shields.io/badge/Groq-161b22?style=flat-square&logoColor=F55036) ![ChromaDB](https://img.shields.io/badge/ChromaDB-161b22?style=flat-square&logoColor=FF6F00) ![Cleanlab](https://img.shields.io/badge/Cleanlab-161b22?style=flat-square&logoColor=58a6ff) |
+| **Backend & Data** | ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=009688) ![Node.js](https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=339933) ![Express](https://img.shields.io/badge/Express-161b22?style=flat-square&logo=express&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-161b22?style=flat-square&logo=flask&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-161b22?style=flat-square&logo=prisma&logoColor=58a6ff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-161b22?style=flat-square&logo=postgresql&logoColor=4169E1) ![MySQL](https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1) ![MongoDB](https://img.shields.io/badge/MongoDB-161b22?style=flat-square&logo=mongodb&logoColor=47A248) ![SQLite](https://img.shields.io/badge/SQLite-161b22?style=flat-square&logo=sqlite&logoColor=003B57) |
+| **Frontend & UI** | ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=06B6D4) ![Streamlit](https://img.shields.io/badge/Streamlit-161b22?style=flat-square&logo=streamlit&logoColor=FF4B4B) ![Bootstrap](https://img.shields.io/badge/Bootstrap-161b22?style=flat-square&logo=bootstrap&logoColor=7952B3) ![Figma](https://img.shields.io/badge/Figma-161b22?style=flat-square&logo=figma&logoColor=F24E1E) |
+| **Cloud, Core & IoT** | ![AWS S3](https://img.shields.io/badge/AWS%20S3-161b22?style=flat-square&logo=amazonaws&logoColor=FF9900) ![Vertex AI](https://img.shields.io/badge/Vertex%20AI-161b22?style=flat-square&logo=googlecloud&logoColor=4285F4) ![Firebase](https://img.shields.io/badge/Firebase-161b22?style=flat-square&logo=firebase&logoColor=FFCA28) ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=FCC624) ![Java](https://img.shields.io/badge/Java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00) ![C](https://img.shields.io/badge/C%20%2F%20C++-161b22?style=flat-square&logo=cplusplus&logoColor=00599C) ![Arduino](https://img.shields.io/badge/Arduino%20%2F%20ESP32-161b22?style=flat-square&logo=arduino&logoColor=00979D) ![MediaPipe](https://img.shields.io/badge/MediaPipe-161b22?style=flat-square&logoColor=0097A7) |
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## 🗺️ Build Timeline
 
-<div align="center">
-
-<img height="168" src="https://github-readme-stats.vercel.app/api?username=Abhishek2586&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true&rank_icon=github&include_all_commits=true" alt="Abhishek's GitHub Stats"/>
-&nbsp;&nbsp;
-<img height="168" src="https://streak-stats.demolab.com?user=Abhishek2586&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b25&currStreakLabel=58a6ff&sideLabels=7d8590&dates=7d8590" alt="GitHub Streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Abhishek2586&theme=react-dark&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=58a6ff" width="95%" alt="Contribution Activity Graph"/>
-
-<br/><br/>
-
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek2586&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8&hide=html,css,scss" alt="Top Languages"/>
-
-</div>
-
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Abhishek2586&theme=darkhub&no-frame=true&column=6&margin-w=6&margin-h=6)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
+```mermaid
+timeline
+    title Engineering Trajectory — 2024 to 2028
+    2024 : B.Tech AIML @ VIT Pune : Joined IEEE CIS & GedIT Coding Club : Started LocalXplorer PWA
+    2025 : LocalXplorer Live (90+ Lighthouse) & LASER Hand Tracker : NEXORA Health, UrbanNest DBMS & Fruit Ninja Pro : Built PulmoScan AI
+    2026 H1 : Infosys Springboard 6.0 Intern — File-AI (RAG) : PulmoScan AI Published @ ICTEAH 2026 : ScriptCare, CostSentinel (48h Solo), UrbanSimAI & FasalNiti
+    2026 H2 : Intern @ Flyrank & Brand Ambassador @ HackIndia : HypothesisGuard, DataGuard ML, AI Knowledge Base, LocalConnect & CineMatch : ScriptCare Under Review & NEXORA Patent Examination
+    2027-28 : Production AI Systems & Applied ML Research : Open to SWE / ML Internships & High-Impact Collabs
+```
 
 ---
 
 <details>
-<summary>📦 <b>Click to explore all repositories</b></summary>
+<summary>📦 <b>Full Project Vault — 15 More Builds across AI, Full-Stack & Core CS</b></summary>
 <br/>
 
-<div align="center">
+#### 🤖 AI, Data Science & Analytics
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| 🎬 **CineMatch** | `FastAPI` `React` `SQLite` `scikit-learn` | Hybrid movie recommender blending TF-IDF, item collaborative filtering & explainable rankings |
+| 📄 **[File-AI](https://github.com/Abhishek2586/File-AI)** | `RAG` `LLMs` `FastAPI` `Python` | Semantic document search & conversational Q&A built during Infosys Springboard 6.0 |
+| 🏙️ **[UrbanSimAI](https://github.com/Abhishek2586/UrbanSimAI)** | `NLP` `CNN` `TypeScript` | Smart city simulation, predictive analytics & automated civic complaint routing |
+| 📈 **[Global EV Market Analysis](https://github.com/Abhishek2586/global-ev-market-analysis)** | `Python` `Jupyter` `Data Viz` | End-to-end EV adoption trends, growth trajectories & market intelligence |
+| 📊 **[Stock Market Analytics](https://github.com/Abhishek2586/Stock-Market-Data-Structures)** | `DSA` `Time-Series` `HTML` | Financial data engineering & trend visualization driven by core data structures |
 
-| Repo | Stack | What it is |
-|------|-------|------------|
-| [🌏 India-Travel-Recommender](https://github.com/Abhishek2586/India-Travel-Recommender) | `HTML` | Smart travel recommendations across India |
-| [📈 global-ev-market-analysis](https://github.com/Abhishek2586/global-ev-market-analysis) | `Jupyter Notebook` | EV adoption trends & business insights analysis |
-| [📊 Stock-Market-Data-Structures](https://github.com/Abhishek2586/Stock-Market-Data-Structures) | `HTML` | DSA applied to real stock market scenarios |
-| [🏘️ UrbanNest Society Mgmt](https://github.com/Abhishek2586/UrbanNest_Society_Management_System_DBMS_SQL) | `HTML` `SQL` | RBAC society management with full DBMS |
-| [🔴 LASER Hand Tracker](https://github.com/Abhishek2586/LASERHANDTRACKER) | `Python` `OpenCV` | Real-time hand tracking via laser pointer & CV |
-| [⏱️ Job Scheduling in C](https://github.com/Abhishek2586/Job_Scheduling_Algorithm_Using_C) | `C` | OS scheduling algorithms implemented from scratch |
-| [👥 Employee Mgmt (OOP)](https://github.com/Abhishek2586/Employee_Management_System_OOP) | `Java` | Full OOP employee management system |
-| [💰 Finance Website](https://github.com/Abhishek2586/FINANCE_WEBSITE) | `HTML` | Personal finance tracking web app |
-| [🍎 Fruit Ninja Pro](https://github.com/Abhishek2586/fruit-ninja-game-pro) | `Python` `Pygame` | Classic Fruit Ninja — slice fruits, dodge bombs |
-| [🌐 Portfolio](https://github.com/Abhishek2586/abhishekbhangdiya.github.io) | `HTML` | Personal portfolio → [live here](https://abhishekbhangdiya.github.io) |
+#### 🌐 Full-Stack & Web Platforms
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| 🏦 **[NexBank-OS](https://github.com/Abhishek2586/NexBank-OS)** | `JavaScript` `HTML` `FinTech` | Banking operations platform with secure transaction workflows & account management |
+| 🏘️ **[UrbanNest Society Mgmt](https://github.com/Abhishek2586/UrbanNest_Society_Management_System_DBMS_SQL)** | `Node.js` `Express` `MySQL` `Bootstrap` | RBAC community platform for residents, staff, visitors, billing & event workflows |
+| 🏛️ **[Ministry of Finance (GoI) Portal](https://github.com/Abhishek2586/FINANCE_WEBSITE)** | `HTML` `CSS3` `Bootstrap` `EmailJS` | Responsive GoI public finance portal featuring Union Budget docs & interactive tax calculator |
+| 🌏 **[India Travel Recommender](https://github.com/Abhishek2586/India-Travel-Recommender)** | `HTML` `JavaScript` | Destination discovery and smart travel itinerary recommender across India |
+| 🌐 **[Personal Portfolio](https://github.com/Abhishek2586/abhishekbhangdiya.github.io)** | `HTML` `CSS` `JS` | Interactive developer portfolio → [abhishekbhangdiya.github.io](https://abhishekbhangdiya.github.io) |
 
-</div>
+#### ⚙️ Systems, Core CS & Hardware
+| Project | Stack | Summary |
+| :--- | :--- | :--- |
+| 🔴 **[LASER Hand Tracker](https://github.com/Abhishek2586/LASERHANDTRACKER)** | `Python` `OpenCV` `MediaPipe` `Arduino` | Real-time palm-controlled laser turret bridging live webcam CV & X/Y servo motors |
+| 👥 **[Employee Mgmt System](https://github.com/Abhishek2586/Employee_Management_System_OOP)** | `Java` `Swing` `MySQL` | Desktop OOP hierarchy app (Manager/Developer/Employee) with salary analytics & exports |
+| ⏱️ **[CPU Job Scheduling](https://github.com/Abhishek2586/Job_Scheduling_Algorithm_Using_C)** | `C` `OS Algorithms` | From-scratch FCFS, SJF, Priority & Round Robin scheduler with performance metrics |
+| 🍎 **[Fruit Ninja Pro](https://github.com/Abhishek2586/fruit-ninja-game-pro)** | `Python` `Pygame` `OOP` | Multi-mode arcade game with custom blades, power-ups, particles & JSON high scores |
+| ❌ **Tic-Tac-Toe Engine** | `C` | Modular console game with turn validation, win/draw checks & menu state loop |
 
 </details>
 
 ---
 
-## 🐍 My Contributions, Getting Eaten Alive
+## 📊 GitHub Telemetry
 
 <div align="center">
+
+<img height="162" src="https://github-readme-stats.vercel.app/api?username=Abhishek2586&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&count_private=true&rank_icon=github&include_all_commits=true" alt="Abhishek's GitHub Stats"/>
+&nbsp;
+<img height="162" src="https://streak-stats.demolab.com?user=Abhishek2586&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=ff7b25&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak"/>
+
+<br/>
+
+<img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhishek2586&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=8&hide=html,css,scss" alt="Top Languages"/>
+
+<br/><br/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)"
     srcset="https://raw.githubusercontent.com/Abhishek2586/Abhishek2586/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)"
     srcset="https://raw.githubusercontent.com/Abhishek2586/Abhishek2586/output/github-contribution-grid-snake.svg">
-  <img alt="Snake eating contributions" width="100%"
+  <img alt="Contribution Snake" width="98%"
     src="https://raw.githubusercontent.com/Abhishek2586/Abhishek2586/output/github-contribution-grid-snake-dark.svg">
 </picture>
-
-<details>
-<summary>⚙️ <b>One-time snake setup (5 min)</b></summary>
-<br/>
-
-Create `.github/workflows/snake.yml` in this repo:
-
-```yaml
-name: Generate Snake
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-  push:
-    branches: [main]
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-      - uses: crazy-max/ghaction-github-pages@v3
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-Then: **Actions tab → enable → run manually once → done.** 🐍
-
-</details>
 
 </div>
 
@@ -331,16 +262,12 @@ Then: **Actions tab → enable → run manually once → done.** 🐍
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0d1b2a,60:1b2838,100:0d1117&height=130&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,30:0f172a,65:172554,100:0d1117&height=120&section=footer"/>
 
-*"Ships > slides. Code > credentials. Build things that matter."*
+**"Ships > slides. Systems > demos. Build things that matter."**
 
 <br/>
 
-✉️ **[abhishekbhangdiya@gmail.com](mailto:abhishekbhangdiya@gmail.com)**
-&nbsp;·&nbsp;
-📎 **[linkedin.com/in/abhishekbhangdiya](https://linkedin.com/in/abhishekbhangdiya)**
-&nbsp;·&nbsp;
-🌐 **[abhishekbhangdiya.github.io](https://abhishekbhangdiya.github.io)**
+[abhibhangdiya@gmail.com](mailto:abhibhangdiya@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/abhishekbhangdiya) &nbsp;·&nbsp; [Portfolio](https://abhishekbhangdiya.github.io) &nbsp;·&nbsp; [LocalXplorer](https://localxplorer.web.app)
 
 </div>
